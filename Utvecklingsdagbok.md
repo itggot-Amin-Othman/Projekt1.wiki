@@ -2,15 +2,15 @@
 # 2018-02-09
 
 ## Vad har jag gjort idag?
-
+Gjort bilder till hemsidan och ändrat lite CSS struktur
 
 
 ## Vad har jag lärt mig?
-
+Tränat på PS
 
 
 ## Vad ska jag göra nästa gång?
-
+Ska lägga in footer och sen fokusera på funktion över form.
 
 # 2018-02-02
 

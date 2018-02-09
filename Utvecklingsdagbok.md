@@ -1,4 +1,17 @@
 
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+
+
+## Vad har jag lärt mig?
+
+
+
+## Vad ska jag göra nästa gång?
+
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
